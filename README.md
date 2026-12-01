@@ -1,4 +1,3 @@
-[README_1.md](https://github.com/user-attachments/files/35315504/README_1.md)
 # AltMail
 
 A World of Warcraft: **Forever** addon that adds a panel next to the mailbox for quickly mailing your alts.
